@@ -1,1 +1,4 @@
-Welcome to the IDK-Project-P2-Group-5 wiki!
+Welcome to the Project wiki!
+
+Here we will be posting our project resources, like sketches, interview results, and design profiles.
+You will also be able to find our reasonings for design choices, as well as TO-DOs and issues.
