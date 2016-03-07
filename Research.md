@@ -1,0 +1,1 @@
+Below you will find the quick-and-dirty research done to understand end-users and stakeholders.
