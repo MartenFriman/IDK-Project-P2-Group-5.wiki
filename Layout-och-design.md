@@ -4,7 +4,7 @@ Våra designval är på grund av detta centrerade runt så tydlig presentation a
 
 ![](http://i.imgur.com/pjyzy1x.jpg)
 
-Sedan vår första presentation av conceptet har vi valt att designa om vår layout en del. Då vårt fokus fortfarande ligger på försenade elever har vi valt att tills vidare helt fokusera på närliggande föreläsningar, då det finns tidpunkter då allt för många föreläsningar är schemalagda samtidigt. 
+Sedan vår första presentation av conceptet har vi valt att designa om vår layout en del. Då vårt fokus fortfarande ligger på försenade elever har vi valt att tills vidare helt fokusera på närliggande föreläsningar, då det finns tidpunkter då allt för många föreläsningar är schemalagda samtidigt. Detta resulterar i att det blir omöjligt att både visa närliggande föreläsningar i ett format som är lättavläst, och senare föreläsningar.
 Skärmytan som vi tjänar på detta ämnar vi använda för att kontrollera storleken och tydligheten av informationen som visas, för att säkerställa att den alltid är lätt att utläsa. 
 
 Vid tidpunkter då det endast är ett fåtal föreläsningar som ska visas så kommer informationsfälten att expandera, och spacing mellan dem ökar. 
