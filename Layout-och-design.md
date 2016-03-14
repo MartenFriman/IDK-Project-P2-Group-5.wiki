@@ -2,7 +2,7 @@ Vi har valt att lägga fokus på studenter som är försenade till lektioner, oc
 
 Våra designval är på grund av detta centrerade runt så tydlig presentation av information som möjligt - studenter ska kunna hitta sin föreläsning i ett ögonkast medan de springer förbi. 
 
-![](https://trello-attachments.s3.amazonaws.com/56e2a654a8fa8101b64dec6f/1080x1880/d55e6b3d7f835a73a7f0182a268d6f34/MockupColor.jpg)
+![](http://i.imgur.com/pjyzy1x.jpg)
 
 Sedan vår första presentation av conceptet har vi valt att designa om vår layout en del. Då vårt fokus fortfarande ligger på försenade elever har vi valt att tills vidare helt fokusera på närliggande föreläsningar, då det finns tidpunkter då allt för många föreläsningar är schemalagda samtidigt. 
 Skärmytan som vi tjänar på detta ämnar vi använda för att kontrollera storleken och tydligheten av informationen som visas, för att säkerställa att den alltid är lätt att utläsa. 
