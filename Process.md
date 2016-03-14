@@ -1,3 +1,4 @@
+On this page, you will find our broad process on a weekly basis.
 
 Week 1 - Project Start - COMPLETE
 - Establishment of platforms & documentation (Trello, GitHub)
