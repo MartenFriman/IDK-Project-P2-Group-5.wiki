@@ -1,3 +1,4 @@
+
 Week 1 - Project Start - COMPLETE
 - Establishment of platforms & documentation (Trello, GitHub)
 - Research (Observation & Interviews)
