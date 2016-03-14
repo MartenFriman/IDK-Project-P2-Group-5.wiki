@@ -10,6 +10,8 @@ Week 1 - Project Start - COMPLETE
 
 Week 2 - Sprint 1
 -
+- Coding GUI
+- Coding XML parsing backend
 - Sprint demo (18/3)
 
 Week 3 - Sprint 2
