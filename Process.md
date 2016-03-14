@@ -1,4 +1,5 @@
 On this page, you will find our broad process on a weekly basis.
+For greater detail about the process, please refer to our [Trello board](https://trello.com/b/Hp30v7bw).
 
 Week 1 - Project Start - COMPLETE
 -
