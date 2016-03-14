@@ -8,6 +8,7 @@ Week 1 - Project Start - COMPLETE
 - Initial concept presentation (11/3)
 
 Week 2 - Sprint 1
+-
 - Sprint demo (18/3)
 
 Week 3 - Sprint 2
