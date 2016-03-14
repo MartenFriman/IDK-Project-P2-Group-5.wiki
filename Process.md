@@ -5,10 +5,10 @@ Week 1 - Project Start - COMPLETE
 - Establishment of platforms & documentation (Trello, GitHub)
 - Research (Observation & Interviews)
 - Initial concept generation
-- Initial concept presentation (18/3)
+- Initial concept presentation (11/3)
 
 Week 2 - Sprint 1
-- 
+- Sprint demo (18/3)
 
 Week 3 - Sprint 2
 -
