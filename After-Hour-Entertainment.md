@@ -6,5 +6,4 @@ Below are some ideas of what should be shown on the screen when all classes are 
 
 ![Imgur](http://imgur.com/MP9rbUe.jpg)
 
-
-
+![Imgur](http://imgur.com/JGcdj2b.jpg)
