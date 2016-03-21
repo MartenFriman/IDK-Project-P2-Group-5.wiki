@@ -10,3 +10,4 @@ Below are simple sketches used to ideate and represent our design ideas.
 
 ![Imgur](http://imgur.com/Vmx8LTQ.jpg)
 
+![Imgur](http://imgur.com/0EYrL2S.jpg)
