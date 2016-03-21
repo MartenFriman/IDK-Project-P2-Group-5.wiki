@@ -16,3 +16,8 @@ Week 2 - Sprint 1
 
 Week 3 - Sprint 2
 -
+- Improve scrolling code
+- Code display for study rooms
+- User testing
+- Create mockups for after hours entertainment
+- Sprint demo (23/3)
