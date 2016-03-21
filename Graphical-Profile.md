@@ -1,1 +1,1 @@
-![alt tag] (http://i.imgur.com/SzZOr0J.jpg)
+![alt tag] (http://i.imgur.com/yNDAEov.jpg)
